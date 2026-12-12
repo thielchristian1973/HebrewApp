@@ -54,7 +54,7 @@ Nicht verwenden:
 - mehrere Akzentfarben, Regenbogen-Fortschritt
 - Streak-Drohungen, Leaderboards (bereits in DESIGN_SYSTEM.md)
 
-## 6. Signature-Momente – VORSCHLAG – noch nicht freigegeben
+## 6. Signature-Momente – FREIGEGEBEN (12.12.2026, Umsetzung erst auf Auftrag im Projekt-Chat)
 1. **Heute: ein Wort des Tages in großer Schrift.** Das aktuelle Lernziel als einzelnes hebräisches Wort mit Niqqud, sehr groß, viel Weißraum, darunter eine Zeile Deutsch und die eine Aktion „Weiterlernen“. Wirkt wie ein gedrucktes Titelblatt, nicht wie ein Dashboard. Aufwand: klein (1 Ansicht, `HebrewText` wiederverwenden).
 2. **Übung: Antwortfläche wie Schreibpapier.** Die Antwort entsteht zeilenweise auf einer ruhigen Fläche mit feiner Grundlinie; richtige Buchstaben setzen sich mit kurzer, ruhiger Überblendung (nur ohne Reduce Motion), Fehler werden durch Unterstreichen plus Symbol gezeigt. Kein Layoutsprung. Aufwand: mittel (eigene Antwortkomponente, Tests für RTL/Cursor).
 3. **Fortschritt: Schriftband statt Balken.** Gelernte Buchstaben und Wörter erscheinen als wachsender Text im Band; ungemessene Bereiche bleiben als hell gerasterte Lücken („nicht bewertet“). Ehrlich, unterscheidet sich klar von Prozentringen. Aufwand: mittel bis hoch (Datenabbildung aus Evidenz, Barrierefreiheit der Lückendarstellung).
