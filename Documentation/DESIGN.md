@@ -1,6 +1,6 @@
 # DESIGN – Leitlinie für die Gestaltung
 
-> **Design-Umsetzung: offen** (seit 12.12.2026) – im nächsten Projekt-Chat zuerst: Konsistenz-Aufräumen nach diesem Dokument (Tokens durchsetzen, zweite Akzentfarbe/Schatten/Verläufe/Rohwerte entfernen), dann die freigegebenen Signature-Momente. Eigener Zweig. Danach diese Zeile auf „Design-Umsetzung: erledigt (Datum)“ setzen.
+> **Design-Umsetzung: offen** (seit 12.12.2026) – im nächsten Projekt-Chat zuerst, auf eigenem Zweig, in dieser Reihenfolge: (1) **Design-Katalog** als versteckte Debug-Ansicht (alle Farben, Schriftstufen, Abstände, Radien, Knöpfe, Listenzeilen, Leer-/Lade-/Fehlerzustände auf einer Seite); (2) **Bildschirmfoto-Tests** der Kernansichten (Hell/Dunkel, zwei Größen; Referenzbilder im Repo, Abweichung = Test rot); (3) **Konsistenz-Aufräumen** nach diesem Dokument – Ziel: `.swiftlint-design-baseline.json` leer (Design-Lint-Regeln aus `~/.claude/swiftlint-design.yml`); (4) die freigegebenen **Signature-Momente**. Danach diese Zeile auf „Design-Umsetzung: erledigt (Datum)“ setzen.
 
 Ergänzt `DESIGN_SYSTEM.md` (hat Vorrang bei Widerspruch). Hier steht nur, was dort fehlt oder präzisiert werden muss. Stand: 12.12.2026. Mobbin-Recherche war nicht möglich (Bezahlplan erforderlich), die Referenzen unten sind eigene Kenntnis, nicht geprüft.
 
