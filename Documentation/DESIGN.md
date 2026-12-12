@@ -1,5 +1,7 @@
 # DESIGN – Leitlinie für die Gestaltung
 
+> **Design-Umsetzung: offen** (seit 12.12.2026) – im nächsten Projekt-Chat zuerst: Konsistenz-Aufräumen nach diesem Dokument (Tokens durchsetzen, zweite Akzentfarbe/Schatten/Verläufe/Rohwerte entfernen), dann die freigegebenen Signature-Momente. Eigener Zweig. Danach diese Zeile auf „Design-Umsetzung: erledigt (Datum)“ setzen.
+
 Ergänzt `DESIGN_SYSTEM.md` (hat Vorrang bei Widerspruch). Hier steht nur, was dort fehlt oder präzisiert werden muss. Stand: 12.12.2026. Mobbin-Recherche war nicht möglich (Bezahlplan erforderlich), die Referenzen unten sind eigene Kenntnis, nicht geprüft.
 
 ## 1. Zweck und Charakter
