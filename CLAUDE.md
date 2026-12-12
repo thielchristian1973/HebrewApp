@@ -11,5 +11,8 @@ Swift 6, strict concurrency; SwiftData hinter Repository-Protokollen. Domain una
 ## Qualität
 RTL von Beginn an. Stabile Content-IDs und atomare Fortschrittsspeicherung. Funktionierende Kernflows bei Mikrofonablehnung, fehlenden Modellen und Flugmodus. Aussagekraft von ASR niemals als Aussprache- oder Verständlichkeitsscore ausgeben. Keine eingebildeten Tests oder Sprachfreigaben. Zunächst Pilot, dann Kurs. Keine Endlosfehler-Schleifen.
 
+## Modelle und Tokenverbrauch
+Hauptmodell Opus 5.5, Subagenten Sonnet 5.5 (global in `~/.claude/settings.json`). Subagenten sparsam einsetzen; Umfang, Ideen und Rückfragen nach `~/.claude/CLAUDE.md`. Ein anderes Modell nur auf ausdrückliche Nutzeranweisung.
+
 ## Ausführung und Übergabe
 Bestehende Arbeit erhalten. Keine destruktiven Git-Befehle, keine Publikation. Unteraufträge im Paket begrenzen die jeweilige Phase. Selbstständig implementieren und verfügbare Tests durchführen; nur echte Blocker melden. Dokumentiere Projekt-/Scheme-Namen, SDK, Buildbefehle, Geräte, offene Messungen, Architekturentscheidungen und nächste Phase. Lokaler Git-Commit nur wenn Repo und Arbeitsweise es erlauben; keine fremden Änderungen committen.
