@@ -1,0 +1,43 @@
+{
+  "fill-specializations": [
+    {
+      "value": {
+        "solid": "srgb:0.16078,0.32157,0.89020,1.00000"
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "solid": "srgb:0.05490,0.10980,0.30196,1.00000"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Aleph",
+      "layers": [
+        {
+          "name": "Aleph",
+          "glass": true,
+          "image-name-specializations": [
+            {
+              "value": "l0.svg"
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.35
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

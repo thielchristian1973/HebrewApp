@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		080598A3CE04A840CBC89A0B /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 8A8EFD4B5C7659B2CD3959F4 /* AppIcon.icon */; };
 		092F322AFAE60774FEFFA3A6 /* TutorProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59FCC93A186D4F5B41E5C6D8 /* TutorProtocols.swift */; };
 		0D08B6143F40026F00ED85C9 /* CapabilityStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 969366438528FC7ADE6EB9FF /* CapabilityStatus.swift */; };
 		0F1A6280B55F4E00C11C8EEB /* retry.wav in Resources */ = {isa = PBXBuildFile; fileRef = 85626CE8FF922B0CF596FB72 /* retry.wav */; };
@@ -125,6 +126,7 @@
 		7D9AD163C1CCACD0057992B8 /* HebrewAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HebrewAppApp.swift; sourceTree = "<group>"; };
 		7F84D85D31CE9B862EF6EF71 /* SwiftDataProgressRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataProgressRepository.swift; sourceTree = "<group>"; };
 		85626CE8FF922B0CF596FB72 /* retry.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = retry.wav; sourceTree = "<group>"; };
+		8A8EFD4B5C7659B2CD3959F4 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		8BF00B04F71BD4A97F58AA0D /* VocabularyStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabularyStepView.swift; sourceTree = "<group>"; };
 		9277F0D5B8CF2EB1A0B3FF8B /* FeedbackCueMapperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackCueMapperTests.swift; sourceTree = "<group>"; };
 		969366438528FC7ADE6EB9FF /* CapabilityStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapabilityStatus.swift; sourceTree = "<group>"; };
@@ -380,6 +382,7 @@
 		ACF8547EC3D03684E9C66198 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
+				8A8EFD4B5C7659B2CD3959F4 /* AppIcon.icon */,
 				167C911C3BCCC14A73812515 /* Assets.xcassets */,
 				A14B51E7695E4F86333D5150 /* Sounds */,
 			);
@@ -498,7 +501,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					5355685E38B4E72F8DAA98A2 = {
 						DevelopmentTeam = "";
@@ -540,6 +543,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				080598A3CE04A840CBC89A0B /* AppIcon.icon in Resources */,
 				88341FB0CAA52D9560FFCC66 /* Assets.xcassets in Resources */,
 				1CAA1E959B455431634B52CA /* Pilot in Resources */,
 				5022EB2CEDFFD34269C94AF6 /* confirm.wav in Resources */,
